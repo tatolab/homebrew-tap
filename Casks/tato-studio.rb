@@ -1,6 +1,6 @@
 cask "tato-studio" do
-  version "0.71.16"
-  sha256 "7d0358d3a0ddf27cd00686c862cdcb5ee107613f22e417ace114c2406de3dc47"
+  version "0.71.18"
+  sha256 "1013b4651aa77ac0aae58d5c2a66505b4a24869383b539785d9a7be61b16974c"
 
   url "https://github.com/tatolab/tatolab-app/releases/download/v#{version}/Tato-Studio-#{version}-arm64.dmg"
   name "Tato Studio"
